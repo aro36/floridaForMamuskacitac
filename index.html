@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- The title shows in the browser tab -->
+    <title>Florida - The Sunshine State</title>
+
+    <!-- This links your external CSS stylesheet to this page -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- header: the banner at the top of every page -->
+    <header>
+        <h1>Florida - The Sunshine State</h1>
+    </header>
+
+    <!-- nav: the navigation menu linking all 5 pages -->
+    <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tallahassee.html">Tallahassee</a>
+        <a href="orlando.html">Orlando</a>
+        <a href="tampa.html">Tampa</a>
+        <a href="form.html">Contact</a>
+    </nav>
+
+    <!-- section: the main content area -->
+    <section>
+        <h2>Welcome to Florida</h2>
+
+        <!-- class="highlight" used here (1st time) -->
+        <p class="highlight">Florida is a southeastern U.S. state known for its warm
+        climate, diverse population, and vibrant economy. It is the third most
+        populous state in the nation.</p>
+
+        <!-- This image needs a file called florida.jpg in your images/ folder -->
+        <img src="florida.png" alt="Map of Florida showing major cities" class="float-img">
+
+        <h3>Quick Facts About Florida</h3>
+
+        <!-- Unordered list: bullet points, order doesn't matter -->
+        <ul>
+            <li>Capital City: Tallahassee</li>
+            <li>Population: approximately 22 million</li>
+            <li>Region: Southeastern United States</li>
+            <li>Nickname: The Sunshine State</li>
+        </ul>
+
+        <h3>Top Reasons to Visit</h3>
+
+        <!-- Ordered list: numbered, order matters -->
+        <ol>
+            <li>Beautiful beaches along both the Atlantic and Gulf coasts</li>
+            <li>World-famous theme parks and entertainment</li>
+            <li>Rich cultural diversity and history</li>
+            <li>Year-round warm weather</li>
+        </ol>
+
+        <!-- External link: target="_blank" makes it open in a new tab -->
+        <p>Learn more at the
+            <a href="https://www.visitflorida.com" target="_blank">official Florida tourism website</a>.
+        </p>
+
+    </section>
+
+    <!-- aside: a sidebar with extra info -->
+    <aside>
+        <!-- class="highlight" used here (2nd time on same page - required by rubric) -->
+        <p class="highlight">This website covers three major Florida cities:
+        Tallahassee, Orlando, and Tampa. Use the navigation above to explore each city.</p>
+    </aside>
+
+    <!-- footer at the bottom of every page -->
+    <footer>
+        <p>Florida Cities Website &copy; 2026 | Alexander Rodriguez</p>
+    </footer>
+
+    <!-- Fun popup for the demo version -->
+<div id="popup-overlay" style="
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+">
+    <div style="
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        text-align: center;
+        max-width: 320px;
+        margin: 20px;
+        font-family: Arial, sans-serif;
+    ">
+        <p style="font-size: 18px; margin-bottom: 20px;">Made this special version just for Mamuśkacita. Don't say I never did anything for you.</p>
+        <button onclick="document.getElementById('popup-overlay').style.display='none';" style="
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background: #f9e5e8;
+            cursor: pointer;
+        ">🦆 Kaczka is the best!</button>
+        <button onclick="document.getElementById('popup-overlay').style.display='none';" style="
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background: #f9e5e8;
+            cursor: pointer;
+        ">Ciasteczko is so tasty. 🤤</button>
+    </div>
+</div>
+
+</body>
+</html>
